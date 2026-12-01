@@ -1,5 +1,5 @@
 <div align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=nhdkn16.nhdkn16&right_color=darkcyan"  />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=nhdangg45.nhdangg45&right_color=darkcyan"  />
 </div>
 
 ###
@@ -50,7 +50,7 @@
   <a href="mailto:nguyenhaidang4524@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="35" alt="gmail logo"  />
   </a>
-  <a href="https://instagram.com/nhdkn163" target="_blank">
+  <a href="https://instagram.com/nhdangg45" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="35" alt="instagram logo"  />
   </a>
 </div>
@@ -60,9 +60,9 @@
 <h3 align="center">-- 🎖️ My Contributions --</h3>
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhdkn16/nhdkn16/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nhdkn16/nhdkn16/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/nhdkn16/nhdkn16/output/pacman-contribution-graph.svg" alt="Pacman Contribution Graph" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhdangg45/nhdangg45/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nhdangg45/nhdangg45/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/nhdangg45/nhdangg45/output/pacman-contribution-graph.svg" alt="Pacman Contribution Graph" width="100%">
   </picture>
 </div>
 
@@ -70,9 +70,9 @@
 
 <h3 align="center">-- 📊 Statistics --</h3>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nhdkn16&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=react&locale=en&hide_border=true&order=1&custom_title=Git%20stats" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nhdkn16&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=react&hide_border=true&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=nhdkn16&locale=en&mode=daily&theme=react&hide_border=true&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=nhdangg45&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=react&locale=en&hide_border=true&order=1&custom_title=Git%20stats" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nhdangg45&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=react&hide_border=true&order=2" height="150" alt="languages graph"  />
+  <img src="https://streak-stats.demolab.com?user=nhdangg45&locale=en&mode=daily&theme=react&hide_border=true&border_radius=5&order=3" height="150" alt="streak graph"  />
 </div>
 
 ##
